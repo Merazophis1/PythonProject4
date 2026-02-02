@@ -9,7 +9,7 @@ from kivy.uix.scrollview import ScrollView
 class EmailValidatorApp(App):
     def build(self):
         # Устанавливаем заголовок окна
-        self.title = "Проверка Email: Иванов + Петров"
+        self.title = "Проверка Email: Денеко + Синякин"
 
         # Основной контейнер
         main_layout = BoxLayout(orientation='vertical', padding=20, spacing=10)
