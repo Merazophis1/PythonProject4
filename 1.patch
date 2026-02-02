@@ -1,0 +1,20 @@
+Subject: [PATCH] 1
+---
+Index: 4.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/4.py b/4.py
+--- a/4.py	(revision 56ce42b86ed91865f14b9baf44a1fde0c9ddfc63)
++++ b/4.py	(revision 5a4df5708e65721f11c21ea78cc4a2c0eca83846)
+@@ -128,4 +128,6 @@
+ 
+ 
+ if __name__ == '__main__':
+-    EmailValidatorApp().run()
+\ No newline at end of file
++    EmailValidatorApp().run()
++
++    #dfssd
+\ No newline at end of file
